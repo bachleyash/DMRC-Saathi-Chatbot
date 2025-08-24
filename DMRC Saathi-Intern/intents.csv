@@ -1,0 +1,30 @@
+text,label
+hello,Chit Chat
+hi there,Chit Chat
+how are you?,Chit Chat
+what's up?,Chit Chat
+good morning,Chit Chat
+can you help me?,Chit Chat
+bye,Chit Chat
+
+i want to go to Rajiv Chowk from IIT,Journey Planner
+from saket to lajpat nagar,Journey Planner
+get me to central secretariat from hauz khas,Journey Planner
+how to reach dwarka from noida city centre,Journey Planner
+i need directions from rohini to connaught place,Journey Planner
+go to botanical garden from anand vihar,Journey Planner
+can you take me to new delhi from sarita vihar,Journey Planner
+
+i want metro,Mode of Transport
+prefer bus,Mode of Transport
+i'll take the bus,Mode of Transport
+give me both options,Mode of Transport
+suggest metro route,Mode of Transport
+i like metro more,Mode of Transport
+
+is there a washroom?,Amenities
+i need a wheelchair,Amenities
+do you have drinking water?,Amenities
+can i park my vehicle?,Amenities
+parking available?,Amenities
+i cannot walk,Amenities

@@ -1,0 +1,6 @@
+text,intent
+I want to travel by metro,mode
+Can I go by bus?,mode
+Give me both options,mode
+Show metro and bus routes,mode
+Which is better: metro or bus?,mode

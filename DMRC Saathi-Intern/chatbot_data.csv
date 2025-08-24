@@ -1,0 +1,32 @@
+text,intent
+Hi,chitchat
+Hello there,chitchat
+Hey!,chitchat
+How are you?,chitchat
+What's up?,chitchat
+Good morning!,chitchat
+Good evening,chitchat
+How’s your day going?,chitchat
+Tell me a joke,chitchat
+What are you doing?,chitchat
+Do you like Delhi?,chitchat
+How do I go from AIIMS to Noida?,journey
+Can I take the metro from Rajiv Chowk to Dwarka?,journey
+I want to travel from Janakpuri to Hauz Khas,journey
+Give me directions from Akshardham to INA,journey
+Which line connects Vishwavidyalaya and Kashmere Gate?,journey
+Tell me how to reach Huda City Centre from Central Secretariat,journey
+Is there a metro from GTB Nagar to Botanical Garden?,journey
+What transport mode is available from AIIMS to NSP?,journey
+Metro route between Shahdara and New Delhi,journey
+Plan a route from Lajpat Nagar to Nehru Place,journey
+Is there a washroom at Hauz Khas?,accessibility
+Does AIIMS have wheelchair access?,accessibility
+Is drinking water available at Rajiv Chowk?,accessibility
+How many washrooms are there at Kashmere Gate?,accessibility
+Can I get drinking water at Lajpat Nagar station?,accessibility
+Is there wheelchair accessibility at Huda City Centre?,accessibility
+Are there toilets at Noida Sector 18?,accessibility
+Does Central Secretariat station have accessible facilities?,accessibility
+Is there parking at Janakpuri West?,accessibility
+Can I use a wheelchair at INA metro station?,accessibility
